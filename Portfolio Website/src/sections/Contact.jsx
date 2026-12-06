@@ -119,7 +119,7 @@ function Contact() {
                 </a>
 
                 <a
-                  href="https://github.com/"
+                  href="https://github.com/PayalWarkade"
                   target="_blank"
                   rel="noreferrer"
                   className="hover:underline"
